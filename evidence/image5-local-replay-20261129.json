@@ -1,0 +1,236 @@
+{
+  "date": "2026-11-29",
+  "image": "zhixun-abc:0.4.2-abc-combined",
+  "archive_sha256": "b9b5d5bbe1a50cf33ce278d47d0a68c5873f18f437148f0e2d96131dcdef64f7",
+  "source_snapshot": "23c7181b1922085d72cc0c8baaf04a3343dc2129",
+  "runtime": {
+    "os": "Windows",
+    "harness_sdk": "1.0.5",
+    "swanlab": "0.10.6",
+    "swanlab_mode": "offline",
+    "decision_provider": "local predetermined plan responses",
+    "blas_threads": 1
+  },
+  "datasets": {
+    "A": {
+      "dataset": "A",
+      "python": "3.12.14",
+      "numpy": "2.3.5",
+      "train_rows": 445,
+      "validation_rows": 1244,
+      "train_sha256": "sha256:c724014feb2c968d144e167f4997d2ad2125df3825abf4306c9c87c8f08de6c0",
+      "validation_sha256": "sha256:6be1370388bf67d017f7426a51e149a65baf9bc1186f5f41f6731ce5006ffbee",
+      "official_checkpoint_sha256": "sha256:fd1e08b2aad08b2e9754f9b2dfdc029481c0da7ecdedca0abb0ec6fcc818c757",
+      "elapsed_seconds": 23.827999999994063,
+      "swanlab_run_count": 5,
+      "rounds": [
+        {
+          "round": 1,
+          "plan": "budgeted_drift",
+          "selected_artifact": "round-1-candidate-1",
+          "swanlab_logged": true,
+          "optimizer_steps_attempted": 80,
+          "selected_epoch": 19,
+          "validation_rows": 311,
+          "parent_macro_f1": 0.5475613463626493,
+          "candidate_macro_f1": 0.5672611883138199
+        },
+        {
+          "round": 2,
+          "plan": "budgeted_drift",
+          "selected_artifact": "round-2-candidate-1",
+          "swanlab_logged": true,
+          "optimizer_steps_attempted": 224,
+          "selected_epoch": 14,
+          "validation_rows": 622,
+          "parent_macro_f1": 0.87217545781757,
+          "candidate_macro_f1": 0.8849502987434023
+        },
+        {
+          "round": 3,
+          "plan": "budgeted_drift",
+          "selected_artifact": "round-3-candidate-1",
+          "swanlab_logged": true,
+          "optimizer_steps_attempted": 20,
+          "selected_epoch": 1,
+          "validation_rows": 933,
+          "parent_macro_f1": 0.9338415410429315,
+          "candidate_macro_f1": 0.9362121139452105
+        }
+      ],
+      "optimizer_steps_attempted": 324,
+      "forward_only_pool": {
+        "n": 1244,
+        "macro_f1": 0.9062767865445415,
+        "class_support": {
+          "Acetaldehyde": 109,
+          "Acetone": 532,
+          "Ammonia": 100,
+          "Ethanol": 164,
+          "Ethylene": 334,
+          "Toluene": 5
+        },
+        "class_recall": {
+          "Acetaldehyde": 0.9174311926605505,
+          "Acetone": 0.9924812030075187,
+          "Ammonia": 1,
+          "Ethanol": 0.9573170731707317,
+          "Ethylene": 0.9161676646706587,
+          "Toluene": 1
+        },
+        "accuracy": 0.9614147909967846
+      },
+      "selected_checkpoint_sha256": "sha256:6dcef86911e64b1673fc9bc39ff88ed8bc0386c6196a27c8ac777d33e97c8437",
+      "selected_checkpoint_optimizer_steps": 356
+    },
+    "B": {
+      "dataset": "B",
+      "python": "3.12.14",
+      "numpy": "2.3.5",
+      "train_rows": 7032,
+      "validation_rows": 1679,
+      "train_sha256": "sha256:71b2663fffd3d7ef6dca8a7b3feb31c3feb96c57f385335d03041a5fa431054a",
+      "validation_sha256": "sha256:23673a66bc22a166bf2f47b18f9c9d594f7e66a9aad88ddbccbcaea2310d9eb3",
+      "official_checkpoint_sha256": "sha256:c7d819fcee9d25459c583b5ffdb35593d4a47b524ed152d0226bf81a283314b4",
+      "elapsed_seconds": 12.531999999991967,
+      "swanlab_run_count": 3,
+      "rounds": [
+        {
+          "round": 1,
+          "plan": "vibration95",
+          "selected_artifact": "round-1-candidate-1",
+          "swanlab_logged": true,
+          "optimizer_steps_attempted": 330,
+          "selected_epoch": 1,
+          "parent_rmse": 681.1598326043113,
+          "candidate_rmse": 428.37195364654445
+        },
+        {
+          "round": 2,
+          "plan": "vibration95",
+          "selected_artifact": "round-2-candidate-1",
+          "swanlab_logged": true,
+          "optimizer_steps_attempted": 440,
+          "selected_epoch": 4,
+          "parent_rmse": 428.37195364654445,
+          "candidate_rmse": 428.2294064323381
+        },
+        {
+          "round": 3,
+          "plan": "condition_calibration",
+          "selected_artifact": "round-3-candidate-1",
+          "swanlab_logged": true,
+          "optimizer_steps_attempted": 0,
+          "selected_epoch": null,
+          "parent_rmse": 428.2294064323381,
+          "candidate_rmse": 425.39127372931347
+        }
+      ],
+      "optimizer_steps_attempted": 770,
+      "initial": {
+        "n": 1679,
+        "rmse": 681.1598326043113,
+        "bias": -365.38394916105057
+      },
+      "final": {
+        "n": 1679,
+        "rmse": 425.39127372931347,
+        "bias": 49.48990752803277
+      },
+      "selected_checkpoint_files": [
+        {
+          "path": "checkpoint.npz",
+          "sha256": "sha256:713a77d8aa67f454a5872e033fe65961bd6226610a440eaaa7aab8326b0f9a0e",
+          "size_bytes": 355052
+        },
+        {
+          "path": "curve.npz",
+          "sha256": "sha256:c8c16d3295542945ca5d3f69fa74ea01fc7b1ef844a2b340f43a52cc91d77ea5",
+          "size_bytes": 98648
+        },
+        {
+          "path": "stages.npz",
+          "sha256": "sha256:522cc0908c11a329dcb09090d86f1af388b52637e6e3fa3a692c3e9e43ba7b61",
+          "size_bytes": 2344
+        }
+      ]
+    },
+    "C": {
+      "dataset": "C",
+      "python": "3.12.14",
+      "numpy": "2.3.5",
+      "train_rows": 113089,
+      "validation_rows": 23049,
+      "train_sha256": "sha256:fcfaeaf1e50a0cc01766dfba5fd34c7369f1fe14bf583111837e847865fac281",
+      "validation_sha256": "sha256:0cc747f9998c5d7ee1e4eac6aec0db9f5ed4d2de149a1b1cbe689cce6b6aaca7",
+      "official_checkpoint_sha256": "sha256:98ec6e30e38aee56ca15b7d624a8f412226d46fe97b170667a567601c700bc4e",
+      "elapsed_seconds": 87.20300000000861,
+      "swanlab_run_count": 3,
+      "rounds": [
+        {
+          "round": 1,
+          "plan": "anchor",
+          "selected_artifact": "round-1-candidate-1",
+          "swanlab_logged": true,
+          "epochs": 200,
+          "optimizer_steps_attempted": 88400,
+          "parent_rmse": 52.86857256611151,
+          "candidate_rmse": 46.12484551174309,
+          "selected_epoch": 159
+        },
+        {
+          "round": 2,
+          "plan": "short",
+          "selected_artifact": "round-1-candidate-1",
+          "swanlab_logged": true,
+          "epochs": 16,
+          "optimizer_steps_attempted": 7072,
+          "parent_rmse": 46.12484551174309,
+          "candidate_rmse": 46.25797018938811,
+          "selected_epoch": null
+        },
+        {
+          "round": 3,
+          "plan": "medium",
+          "selected_artifact": "round-1-candidate-1",
+          "swanlab_logged": true,
+          "epochs": 24,
+          "optimizer_steps_attempted": 10608,
+          "parent_rmse": 46.12484551174309,
+          "candidate_rmse": 46.2278328156049,
+          "selected_epoch": null
+        }
+      ],
+      "optimizer_steps_attempted": 106080,
+      "initial": {
+        "rmse": 52.86857256611151,
+        "mae": 38.89982982666355,
+        "over_ratio": 0.5718686277061912,
+        "nasa_mean": 252654.74967861766,
+        "nasa_uncapped": 252654.74967861766,
+        "cap_touch_ratio": 0,
+        "tail_bias": -82.02659145187963,
+        "nasa_score": 5823439325.342459
+      },
+      "final": {
+        "rmse": 46.12484551174309,
+        "mae": 32.69975108956489,
+        "over_ratio": 0.5540370514989804,
+        "nasa_mean": 35520.35945202614,
+        "nasa_uncapped": 1156370.7748237608,
+        "cap_touch_ratio": 0.0160961429996963,
+        "tail_bias": -68.4367946062274,
+        "nasa_score": 818708765.0097505
+      },
+      "selected_checkpoint_files": [
+        {
+          "path": "checkpoint.npz",
+          "sha256": "sha256:eeda341ef853559c64ddb37f08b58c96fd1d8380076539efa1b63ede5b978f32",
+          "size_bytes": 51736
+        }
+      ],
+      "batch_size": 256,
+      "total_epochs": 240
+    }
+  }
+}
