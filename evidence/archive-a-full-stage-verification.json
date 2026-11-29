@@ -1,0 +1,70 @@
+{
+  "scope": "packed A source through SDK on the entire publicly released 1244-row stage",
+  "rounds": [
+    {
+      "plan": "budgeted_drift",
+      "selection": "\u4fdd\u7559\u7236\u6a21\u578b",
+      "budget_evidence": {
+        "drift_score": 0.6520183587522841,
+        "acetaldehyde_support": 109,
+        "acetaldehyde_recall": 0.0,
+        "eligible": true,
+        "already_tried_projection": false,
+        "run_adam_step_budget": 324,
+        "remaining_adam_steps": 324,
+        "requested_epochs": 20,
+        "allowed_epochs": 20,
+        "steps_per_epoch": 4,
+        "reason": "eligible"
+      },
+      "budget_guard": {
+        "passed": false,
+        "checks": {
+          "current_validation_gain": true,
+          "training_macro_retention": false,
+          "current_parent_training_retention": false,
+          "training_class_retention": false,
+          "acetaldehyde_retention": true
+        },
+        "current_validation_gain": 0.19825904132846028,
+        "training_macro_delta": -0.016755136677138682,
+        "parent_training_macro_delta": -0.016755136677138682,
+        "worst_training_class_delta": -0.06666666666666665,
+        "training_reference": "current_parent",
+        "host_gain": 0.1982590413284604,
+        "host_gain_passed": true
+      },
+      "parent_score": 0.7140297220788708,
+      "measured_candidate_score": 0.9122887634073312
+    },
+    {
+      "plan": "standard",
+      "selection": "\u91c7\u7528\u5019\u9009",
+      "budget_evidence": {
+        "drift_score": 0.6520183587522841,
+        "acetaldehyde_support": 109,
+        "acetaldehyde_recall": 0.0,
+        "eligible": false,
+        "already_tried_projection": true,
+        "run_adam_step_budget": 324,
+        "remaining_adam_steps": 244,
+        "reason": "already_tried_projection"
+      },
+      "budget_guard": null,
+      "parent_score": 0.7140297220788708,
+      "measured_candidate_score": 0.9115924039688418
+    }
+  ],
+  "limits": {
+    "cpu_affinity_mask": "0x3",
+    "effective_logical_cpus": 2,
+    "target_commit_limit_bytes": 4294967296,
+    "memory_limit_enforced": true
+  },
+  "peaks": {
+    "process_peak_working_set_bytes": 86319104,
+    "process_peak_commit_bytes": 747597824,
+    "job_peak_process_commit_bytes": 747597824,
+    "job_peak_total_commit_bytes": 747597824
+  }
+}

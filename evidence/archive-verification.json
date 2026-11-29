@@ -1,0 +1,33 @@
+{
+  "scope": "packaged Python application with the local official SDK and substituted model mount",
+  "archive_sha256": "b9b5d5bbe1a50cf33ce278d47d0a68c5873f18f437148f0e2d96131dcdef64f7",
+  "effective_application_changes": [
+    "app/a/contest_submission.py"
+  ],
+  "describe": {
+    "protocol": "contest.harness.workspace.v2",
+    "model_access": "host_gateway_rpc",
+    "sdk": "contest_harness",
+    "sdk_version": "1.0.5",
+    "tasks": [
+      "classification",
+      "regression"
+    ]
+  },
+  "A": {
+    "count": 1244,
+    "checkpoint_sha256": "6dcef86911e64b1673fc9bc39ff88ed8bc0386c6196a27c8ac777d33e97c8437",
+    "accuracy": 0.9670418006430869,
+    "macro_f1": 0.9162775195188968
+  },
+  "B": {
+    "count": 1679,
+    "matches_b_base": true,
+    "rmse": 425.39127372931347,
+    "mae": 365.32641809545976
+  },
+  "C": {
+    "public_predictions_checked": 64,
+    "matches_original_path": true
+  }
+}
